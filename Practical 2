@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- Purpose: Online registration page for a college event (Practical 2) -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+</head>
+<body>
+
+    <h1>TechFest 2027 - Online Registration</h1>
+    <p>Join our annual college festival of technology and talent. Fill in the form below to register.</p>
+    <hr>
+
+    <form action="#" method="post">
+        <p>
+            <label for="name">Participant Name:</label><br>
+            <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}"
+                   title="Enter a 10-digit phone number" required>
+        </p>
+
+        <p>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required>
+        </p>
+
+        <p>
+            <label for="category">Event Category:</label><br>
+            <select id="category" name="category" required>
+                <option value="">-- Select an event --</option>
+                <option value="coding">Coding Competition</option>
+                <option value="quiz">Technical Quiz</option>
+                <option value="web">Web Designing</option>
+                <option value="cultural">Cultural Event</option>
+            </select>
+        </p>
+
+        <p>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I accept the event terms and conditions.</label>
+        </p>
+
+        <p>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </p>
+    </form>
+
+</body>
+</html>
